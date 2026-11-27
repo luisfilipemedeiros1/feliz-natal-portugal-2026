@@ -52,11 +52,26 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold);display:block;font-siz
 .tileband{height:40px;background:var(--azulejo);background-size:40px;border-top:4px solid var(--gold);border-bottom:4px solid var(--gold)}
 
 /* STAYS */
-.stays{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:36px 0 8px}
-.stay{background:#fff;border:1px solid var(--line);border-left:6px solid var(--azul);border-radius:12px;padding:16px 18px}
-.stay h3{margin:0 0 2px;font-family:var(--display);font-size:20px}
-.stay p{margin:0;color:var(--muted);font-size:14px}
+.staysec{padding-top:40px;scroll-margin-top:64px}
+.sh .pt{font-family:var(--display);font-style:italic;color:var(--red);font-size:17px}
+.sh h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);margin:0 0 16px}
+.stays{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin:0}
+.stay{background:#fff;border:1px solid var(--line);border-top:6px solid var(--azul);border-radius:14px;overflow:hidden;padding:0;display:flex;flex-direction:column}
+.stay figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden}
+.stay figure img{width:100%;height:100%;object-fit:cover;display:block}
+.stay figcaption{position:absolute;right:6px;bottom:6px}
+.stay figcaption a{font-size:11px;color:#fff;background:rgba(0,0,0,.45);padding:2px 7px;border-radius:4px;text-decoration:none}
+.stay .nights{position:absolute;left:10px;top:10px;background:var(--gold);color:var(--azul-deep);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
+.stay .sb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .stay .n{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.stay h3{margin:0;font-family:var(--display);font-size:22px}
+.stay p{margin:0;color:var(--muted);font-size:14.5px}
+.stay dl{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.stay dt{font-weight:700;color:var(--azul-deep)}
+.stay dd{margin:0;color:var(--ink)}
+.stay .links{margin-top:auto;padding-top:8px;display:flex;gap:16px}
+.stay .links a{font-weight:700;font-size:14px;text-decoration:none}
+.stay .links a:hover{text-decoration:underline}
 
 /* NAV */
 nav.days{position:sticky;top:0;z-index:20;background:rgba(247,249,253,.96);backdrop-filter:blur(6px);border-bottom:2px solid var(--azul);margin-top:28px}
@@ -139,11 +154,40 @@ footer .big{font-family:var(--display);font-style:italic;font-size:26px;color:va
 <div class="tileband" aria-hidden="true"></div>
 
 <div class="wrap">
-  <div class="stays">
-    <div class="stay"><div class="n">15–17 &amp; 21–22 Dec</div><h3>Upon Angels, Lisbon</h3><p>Rua dos Anjos, near Intendente. <a href="https://www.visitlisboa.com/pt-pt/locais/upon-angels" target="_blank" rel="noopener">About the hotel</a></p></div>
-    <div class="stay"><div class="n">17–19 Dec</div><h3>Eurostars Porto Douro</h3><p>On the river by the Ribeira, breakfast included. <a href="https://www.eurostarshotels.com/eurostars-porto-douro.html" target="_blank" rel="noopener">About the hotel</a></p></div>
-    <div class="stay"><div class="n">19–21 Dec</div><h3>Home in Avelar</h3><p>The farm, decorated for Christmas, with the fires lit.</p></div>
-  </div>
+  <section id="stays" class="staysec">
+    <div class="sh"><span class="pt">Onde ficamos</span><h2>Where we're staying</h2></div>
+    <div class="stays">
+      <article class="stay">
+        <figure><img src="img/stay-lisbon.jpg" alt="Tiled facade on Largo do Intendente, around the corner from the hotel" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Vi%C3%BAva_Lamego_(Largo_do_Intendente)_7159.jpg" target="_blank" rel="noopener">Photo</a></figcaption><span class="nights">3 nights</span></figure>
+        <div class="sb">
+          <div class="n">Tue 15 &amp; Wed 16 Dec, then Mon 21 Dec</div>
+          <h3>Upon Angels, Lisbon</h3>
+          <p>A small adults-only hotel in Anjos, where Stephen and Luís stayed last time. The tiled square of Largo do Intendente is around the corner, and Rossio and the Baixa lights are about 20 minutes on foot.</p>
+          <dl><dt>Address</dt><dd>Rua dos Anjos 10, Lisboa</dd><dt>Metro</dt><dd>Intendente, 2 minutes' walk</dd><dt>Phone</dt><dd>+351 21 154 9640</dd><dt>Rooms</dt><dd>Details to come</dd></dl>
+          <div class="links"><a href="https://www.stayupon.com/en/upon-angels/" target="_blank" rel="noopener">Hotel website ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Upon+Angels+Rua+dos+Anjos+10+Lisboa" target="_blank" rel="noopener">Map ↗</a></div>
+        </div>
+      </article>
+      <article class="stay">
+        <figure><img src="img/stay-porto.jpg" alt="Avenida Gustavo Eiffel along the Douro, where the hotel stands" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Av._de_Gustavo_Eiffel_from_Dom_Luis_I_bridge_(3).jpg" target="_blank" rel="noopener">Photo</a></figcaption><span class="nights">2 nights</span></figure>
+        <div class="sb">
+          <div class="n">Thu 17 to Sat 19 Dec</div>
+          <h3>Eurostars Porto Douro</h3>
+          <p>Right on the Douro, below the Dom Luís I bridge, with a short riverside walk to the Ribeira. Both rooms look out over the river.</p>
+          <dl><dt>Address</dt><dd>Av. Gustavo Eiffel 6–14, Porto</dd><dt>Check-in</dt><dd>Thu 17, from 15:00</dd><dt>Check-out</dt><dd>Sat 19, by 12:00</dd><dt>Breakfast</dt><dd>Included</dd><dt>Phone</dt><dd>+351 22 340 2750</dd></dl>
+          <div class="links"><a href="https://www.eurostarshotels.com/eurostars-porto-douro.html" target="_blank" rel="noopener">Hotel website ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Eurostars+Porto+Douro" target="_blank" rel="noopener">Map ↗</a></div>
+        </div>
+      </article>
+      <article class="stay">
+        <figure><img src="img/avelar.jpg" alt="The village of Avelar" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Largo_do_Pelourinho_de_Avelar.jpg" target="_blank" rel="noopener">Photo</a></figcaption><span class="nights">2 nights</span></figure>
+        <div class="sb">
+          <div class="n">Sat 19 &amp; Sun 20 Dec</div>
+          <h3>Home in Avelar</h3>
+          <p>Our farm in the hills of central Portugal, decorated for Christmas, with the fires lit and the family coming for dinner on Sunday.</p>
+          <dl><dt>From Porto</dt><dd>About 2 hours, via Coimbra</dd><dt>To Óbidos</dt><dd>About 1 hour 30</dd><dt>Bring</dt><dd>A warm sweater for the evenings</dd></dl>
+        </div>
+      </article>
+    </div>
+  </section>
 </div>
 
 <nav class="days" aria-label="Days"><div class="wrap" id="nav"></div></nav>
@@ -261,6 +305,7 @@ function chips(day){
 
 function render(){
  const nav=$("nav"),root=$("days");nav.replaceChildren();root.replaceChildren();
+ const sa=el("a",null,"🛏 Where we stay");sa.href="#stays";nav.append(sa);
  for(const day of DAYS){
   const id="dec"+day.d.slice(8);
   const a=el("a",null,day.dow+" "+(+day.d.slice(8)));a.href="#"+id;nav.append(a);
