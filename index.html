@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Feliz Natal! Christmas in Portugal, 15 to 22 December</title>
+<meta property="og:title" content="Feliz Natal! Christmas in Portugal">
+<meta property="og:description" content="Liana and Shelly's visit, 15 to 22 December 2026: Lisbon, Sintra, Porto, Coimbra, the farm and Óbidos.">
+<meta property="og:image" content="img/lights.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --azul:#123f8a; --azul-deep:#0b2556; --azul-soft:#e6eefb; --tile:#f7f9fd;
+  --red:#b3122e; --red-deep:#8a0c22; --gold:#d9a521; --gold-soft:#fbf1d6; --pine:#1f5c43;
+  --ink:#16223a; --muted:#56627a; --line:#d5deee;
+  --display:"Playfair Display", Georgia, serif; --body:"Figtree", system-ui, -apple-system, sans-serif;
+  --azulejo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%23f7f9fd'/%3E%3Cg fill='none' stroke='%23123f8a' stroke-width='2.2'%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M40 4c8 10 8 20 0 22c-8-2-8-12 0-22zM40 76c8-10 8-20 0-22c-8 2-8 12 0 22zM4 40c10-8 20-8 22 0c-2 8-12 8-22 0zM76 40c-10-8-20-8-22 0c2 8 12 8 22 0z'/%3E%3Cpath d='M0 0l14 14M80 0L66 14M0 80l14-14M80 80L66 66'/%3E%3C/g%3E%3Ccircle cx='40' cy='40' r='5' fill='%23b3122e'/%3E%3Cg fill='%23123f8a'%3E%3Ccircle cx='0' cy='0' r='6'/%3E%3Ccircle cx='80' cy='0' r='6'/%3E%3Ccircle cx='0' cy='80' r='6'/%3E%3Ccircle cx='80' cy='80' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--tile);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:var(--azul)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(18px, env(safe-area-inset-left))}
+
+/* HERO */
+.hero{position:relative;background:radial-gradient(120% 90% at 50% 0%, #1b4fa6 0%, var(--azul-deep) 70%);color:#fff;overflow:hidden;padding:0 0 64px}
+.lights{position:relative;height:64px;margin-bottom:8px}
+.lights svg{position:absolute;inset:0;width:100%;height:64px}
+.bulbs{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-around;padding:0 2%}
+.bulb{width:14px;height:20px;border-radius:50% 50% 45% 45%;margin-top:var(--y);box-shadow:0 0 16px 4px var(--c);background:var(--c);animation:twinkle 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.bulb::before{content:"";position:absolute;width:8px;height:6px;background:#2b3a28;margin:-5px 0 0 3px;border-radius:2px}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45;box-shadow:0 0 4px 1px var(--c)}}
+@media (prefers-reduced-motion:reduce){.bulb{animation:none}}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;padding-top:20px}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--gold)}
+.kicker::before,.kicker::after{content:"✦";color:var(--gold)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(44px,8vw,86px);line-height:.98;margin:14px 0 16px;letter-spacing:-.01em}
+h1 em{font-style:italic;font-weight:600;color:var(--gold);display:block;font-size:.62em;margin-top:6px}
+.lede{font-size:18px;max-width:54ch;color:#dfe8fa;margin:0 0 22px}
+.route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:600}
+.route span{padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.route i{font-style:normal;color:var(--gold)}
+.count{background:#fff;color:var(--ink);border-radius:18px;padding:26px 24px;text-align:center;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.35);border:6px solid transparent;background-clip:padding-box}
+.count::before{content:"";position:absolute;inset:-6px;border-radius:22px;z-index:-1;background:var(--azulejo);background-size:40px}
+.count .ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 16px;border-radius:6px;white-space:nowrap}
+.count .num{font-family:var(--display);font-weight:800;font-size:76px;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.count .lbl{font-weight:600;color:var(--muted)}
+.count .dates{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
+.tileband{height:40px;background:var(--azulejo);background-size:40px;border-top:4px solid var(--gold);border-bottom:4px solid var(--gold)}
+
+/* STAYS */
+.stays{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:36px 0 8px}
+.stay{background:#fff;border:1px solid var(--line);border-left:6px solid var(--azul);border-radius:12px;padding:16px 18px}
+.stay h3{margin:0 0 2px;font-family:var(--display);font-size:20px}
+.stay p{margin:0;color:var(--muted);font-size:14px}
+.stay .n{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+
+/* NAV */
+nav.days{position:sticky;top:0;z-index:20;background:rgba(247,249,253,.96);backdrop-filter:blur(6px);border-bottom:2px solid var(--azul);margin-top:28px}
+nav.days .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav.days a{flex:0 0 auto;text-decoration:none;color:var(--azul);font-weight:600;font-size:14px;padding:7px 13px;border-radius:999px;border:1.5px solid var(--azul);background:#fff}
+nav.days a:hover,nav.days a:focus-visible{background:var(--azul);color:#fff;outline:none}
+
+/* DAYS */
+section.day{padding:46px 0 6px;scroll-margin-top:64px}
+.dhead{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-bottom:16px}
+.date{width:92px;border-radius:12px;overflow:hidden;text-align:center;background:#fff;border:2px solid var(--azul);box-shadow:0 4px 0 var(--azul)}
+.date .m{background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.12em;padding:4px 0}
+.date .d{font-family:var(--display);font-weight:800;font-size:40px;line-height:1.1;color:var(--azul-deep)}
+.date .w{font-size:12px;font-weight:600;color:var(--muted);padding-bottom:6px}
+.dhead h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);margin:0;line-height:1.1}
+.dhead .pt{font-family:var(--display);font-style:italic;color:var(--red);font-size:17px}
+.dhead .night{font-size:14px;color:var(--muted);margin-top:4px}
+.wx{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:14px;padding:7px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.chip b{color:var(--azul-deep)}
+.chip .ic{font-size:18px;line-height:1}
+.chip .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;padding:2px 6px;border-radius:4px}
+.chip .k.f{background:var(--pine);color:#fff}
+.chip .k.t{background:var(--azul-soft);color:var(--azul)}
+.chip.sun{background:var(--gold-soft);border-color:#efd99a}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;box-shadow:0 2px 0 rgba(18,63,138,.08)}
+.card figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--azulejo);background-size:48px}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card figcaption{position:absolute;right:6px;bottom:6px}
+.card figcaption a{font-size:11px;color:#fff;background:rgba(0,0,0,.45);padding:2px 7px;border-radius:4px;text-decoration:none}
+.card .ph{position:absolute;inset:0;display:grid;place-items:center}
+.card .ph span{background:#fff;color:var(--azul-deep);font-family:var(--display);font-weight:800;font-size:22px;padding:10px 18px;border-radius:10px;border:2px solid var(--azul)}
+.card .xm{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.time{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.ct{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.25}
+.cd{font-size:14.5px;color:var(--muted)}
+.more{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;text-decoration:none;color:var(--azul)}
+.more:hover{text-decoration:underline}
+.card.travel{background:transparent;border:2px dashed #b9c6e0;box-shadow:none}
+.card.travel .ct{font-size:17px}
+
+/* FOOTER */
+.feedback{margin:56px 0 0;background:var(--red);color:#fff;border-radius:18px;padding:28px 28px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.feedback .star{font-size:46px;color:var(--gold);line-height:1}
+.feedback h2{margin:0 0 4px;font-family:var(--display);font-size:28px}
+.feedback p{margin:0;color:#ffe3e8}
+footer{margin-top:40px;background:var(--azul-deep);color:#c9d6ef;font-size:13.5px}
+footer .wrap{padding-top:28px;padding-bottom:36px;display:grid;gap:8px}
+footer a{color:#fff}
+footer .big{font-family:var(--display);font-style:italic;font-size:26px;color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="lights" aria-hidden="true">
+    <svg viewBox="0 0 1000 64" preserveAspectRatio="none"><path d="M0 8 Q 62 44 125 10 T 250 10 T 375 10 T 500 10 T 625 10 T 750 10 T 875 10 T 1000 8" fill="none" stroke="#3a4b33" stroke-width="2.5"/></svg>
+    <div class="bulbs" id="bulbs"></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Boas Festas</span>
+      <h1>Feliz Natal, Liana &amp; Shelly!<em>Christmas in Portugal</em></h1>
+      <p class="lede">Eight days of Christmas lights, markets, palaces, port wine and a family dinner by the fire at the farm. Here's the plan so far, with Stephen and Luís.</p>
+      <div class="route" aria-label="Route">
+        <span>Lisbon</span><i>✦</i><span>Sintra</span><i>✦</i><span>Porto</span><i>✦</i><span>Coimbra</span><i>✦</i><span>Avelar</span><i>✦</i><span>Óbidos</span><i>✦</i><span>Lisbon</span>
+      </div>
+    </div>
+    <div class="count" id="countbox">
+      <div class="ribbon">Countdown</div>
+      <div class="num" id="days-left">–</div>
+      <div class="lbl" id="days-lbl">days until you land in Lisbon</div>
+      <div class="dates">Tuesday 15 to Tuesday 22 December 2026</div>
+    </div>
+  </div>
+</header>
+<div class="tileband" aria-hidden="true"></div>
+
+<div class="wrap">
+  <div class="stays">
+    <div class="stay"><div class="n">15–17 &amp; 21–22 Dec</div><h3>Upon Angels, Lisbon</h3><p>Rua dos Anjos, near Intendente. <a href="https://www.visitlisboa.com/pt-pt/locais/upon-angels" target="_blank" rel="noopener">About the hotel</a></p></div>
+    <div class="stay"><div class="n">17–19 Dec</div><h3>Eurostars Porto Douro</h3><p>On the river by the Ribeira, breakfast included. <a href="https://www.eurostarshotels.com/eurostars-porto-douro.html" target="_blank" rel="noopener">About the hotel</a></p></div>
+    <div class="stay"><div class="n">19–21 Dec</div><h3>Home in Avelar</h3><p>The farm, decorated for Christmas, with the fires lit.</p></div>
+  </div>
+</div>
+
+<nav class="days" aria-label="Days"><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap" id="days"></main>
+
+<div class="wrap">
+  <div class="feedback">
+    <div class="star" aria-hidden="true">★</div>
+    <div>
+      <h2>What would you change?</h2>
+      <p>Anything you'd add, skip or swap, tell Stephen on WhatsApp. Nothing here is set in stone yet, and a few bookings are still being made.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="big">Boas Festas!</div>
+    <p id="wxnote">Weather: about two weeks before each day, the chips switch from typical December conditions (ten-year averages) to the live forecast, and they refresh every time this page is opened. Forecasts from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</p>
+    <p>Christmas market dates are the 2026 listings and a couple are still being confirmed. Photos come from Wikipedia and Wikimedia Commons contributors under free licenses; tap "Photo" on any picture for its source and credit.</p>
+  </div>
+</footer>
+
+<script>
+const MAPS=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const SRC={"lights": "https://commons.wikimedia.org/wiki/File:Luzes_de_Natal_na_Rua_Augusta_2017-12-09_01.png", "chiado": "https://commons.wikimedia.org/wiki/File:Armaz%C3%A9ns_do_Chiado_at_dusk_and_with_Christmas_decorations,_Lisbon,_Portugal_julesvernex2.jpg", "alfama": "https://commons.wikimedia.org/wiki/File:Tuk_Tuk_at_Alfama_(16133274809).jpg", "saocarlos": "https://en.wikipedia.org/wiki/Teatro_Nacional_de_S%C3%A3o_Carlos", "wonder": "https://commons.wikimedia.org/wiki/File:Roda_gigante_Wonderland_Lisboa.jpg", "lisbon": "https://commons.wikimedia.org/wiki/File:Lisbon_Sunset_from_Miradouro_da_Gra%C3%A7a.jpg", "bairroalto": "https://en.wikipedia.org/wiki/Bairro_Alto", "regaleira": "https://commons.wikimedia.org/wiki/File:Po%C3%A7o_inici%C3%A1tico,_Quinta_da_Regaleira,_Sintra,_Portugal_julesvernex2.jpg", "sintra": "https://en.wikipedia.org/wiki/Sintra_National_Palace", "ribeira": "https://commons.wikimedia.org/wiki/File:Ribeira_%C3%A0_noite,_Porto.jpg", "bridge": "https://commons.wikimedia.org/wiki/File:Cod_and_exploding_olives_at_Cantinho_do_Avillez_(51705884032).jpg", "francesinha": "https://commons.wikimedia.org/wiki/File:FrancesinhaNoPorto.jpg", "gaia": "https://commons.wikimedia.org/wiki/File:Porto_Riverside_at_Night,_Illuminated_Buildings_and_Douro_River_Boats_(55246920914).jpg", "joanina": "https://commons.wikimedia.org/wiki/File:Biblioteca_Joanina,_Coimbra.jpg", "coimbracity": "https://commons.wikimedia.org/wiki/File:Mercado_de_natal_em_Coimbra_2022_02.jpg", "obidos": "https://commons.wikimedia.org/wiki/File:%C3%93bidos,_mercado_de_Natal!.jpg", "fado": "https://commons.wikimedia.org/wiki/File:Clube_de_Fado_in_Alfama_(Lissabon_2016)_(25491133644).jpg", "nata": "https://en.wikipedia.org/wiki/Pastel_de_nata", "porto": "https://commons.wikimedia.org/wiki/File:TukTuk_Porto.JPG", "aliados": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_Porto_2024_(4).jpg", "cristal": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_Porto_2024_(6).jpg", "wow": "https://commons.wikimedia.org/wiki/File:Ramos_Pinto_Port_Wine_Cellars_Entrance,_Vila_Nova_de_Gaia,_Porto_(54814198436).jpg", "fragas": "https://commons.wikimedia.org/wiki/File:Fragas_de_S%C3%A3o_Sim%C3%A3o_-_Portugal_(11492591315).jpg", "tasc": "https://commons.wikimedia.org/wiki/File:Tascantiga_(42931191482).jpg", "avelar": "https://commons.wikimedia.org/wiki/File:Largo_do_Pelourinho_de_Avelar.jpg"};
+
+const PLACES={"Lisbon":[38.72,-9.14],"Sintra":[38.80,-9.38],"Porto":[41.15,-8.61],"Coimbra":[40.21,-8.43],"Avelar":[39.92,-8.36],"Óbidos":[39.36,-9.16]};
+const CLIMATE={"Lisbon":{hi:16,lo:10,rain:35},"Sintra":{hi:15,lo:9,rain:42},"Porto":{hi:14,lo:9,rain:49},"Coimbra":{hi:15,lo:7,rain:45},"Avelar":{hi:13,lo:7,rain:48},"Óbidos":{hi:15,lo:9,rain:45}};
+
+const DAYS=[
+ {d:"2026-12-15",dow:"Tue",title:"Welcome to Lisbon",pt:"Bem-vindas a Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
+  {time:"Arrival",t:"Land and settle in",d:"Check in at the hotel and rest after the flight.",cls:"travel"},
+  {time:"After dark",t:"The Christmas lights walk",d:"Chiado, Rua Augusta and its triumphal arch, then the giant tree in Praça do Comércio.",img:"lights",link:"https://en.wikipedia.org/wiki/Rua_Augusta_Arch",more:"Rua Augusta Arch",xmas:1},
+  {time:"Dinner",t:"Taberna da Rua das Flores",d:"A tiny Chiado taberna with Portuguese small plates. A gentle first night.",img:"chiado",link:MAPS("Taberna da Rua das Flores Lisboa"),more:"Map"},
+ ]},
+ {d:"2026-12-16",dow:"Wed",title:"A Christmas day in Lisbon",pt:"Natal em Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:15",items:[
+  {time:"10:00",t:"Tuk-tuk tour of Lisbon",d:"About two hours through Alfama, Graça and Mouraria, stopping at the viewpoints. The whole city first, then the Christmas exploring.",img:"alfama",link:"https://en.wikipedia.org/wiki/Alfama",more:"Alfama"},
+  {time:"12:30",t:"Lunch at Café Lisboa",d:"José Avillez's café on Largo de São Carlos, beside the opera house.",img:"saocarlos",link:MAPS("Café Lisboa José Avillez Largo de São Carlos"),more:"Map"},
+  {time:"14:30",t:"Wonderland Lisboa",d:"The Christmas fair in Parque Eduardo VII: a Ferris wheel over the city, an ice rink and stalls. Free entry.",img:"wonder",link:"https://www.wonderlandlisboa.pt/",more:"Wonderland Lisboa",xmas:1},
+  {time:"About 17:00",t:"Sunset at a viewpoint",d:"After a rest at the hotel. Lisbon in the golden hour.",img:"lisbon",link:"https://en.wikipedia.org/wiki/Lisbon",more:"Lisbon"},
+  {time:"20:00",t:"Dinner at Rosamar",d:"Rua da Rosa, at the top of Bairro Alto.",img:"bairroalto",link:MAPS("Rosamar Rua da Rosa 317 Lisboa"),more:"Map"},
+ ]},
+ {d:"2026-12-17",dow:"Thu",title:"Sintra, then north to Porto",pt:"Rumo ao Porto",night:"Eurostars Porto Douro",wx:["Sintra","Porto"],sunset:"17:05 in Porto",items:[
+  {time:"Morning",t:"Quinta da Regaleira",d:"The initiation well, grottoes and gardens of a romantic palace in the Sintra hills. We go at opening time.",img:"regaleira",link:"https://www.regaleira.pt/",more:"regaleira.pt"},
+  {time:"Lunch",t:"Tascantiga, Sintra",d:"Small plates in the old town, near the National Palace.",img:"tasc",link:MAPS("Tascantiga Sintra"),more:"Map"},
+  {time:"About 14:30",t:"Drive north to Porto",d:"About three hours and fifteen minutes.",cls:"travel"},
+  {time:"Evening",t:"The Ribeira by night",d:"Porto's riverfront under the lights, right outside the hotel.",img:"ribeira",link:"https://en.wikipedia.org/wiki/Ribeira_Square",more:"The Ribeira",xmas:1},
+  {time:"Dinner",t:"Cantinho do Avillez",d:"Relaxed and reliable, a short walk up from the river.",img:"bridge",link:MAPS("Cantinho do Avillez Porto"),more:"Map"},
+ ]},
+ {d:"2026-12-18",dow:"Fri",title:"Porto and the port wine lodges",pt:"Porto e Gaia",night:"Eurostars Porto Douro",wx:["Porto"],sunset:"17:05",items:[
+  {time:"Morning",t:"Tuk-tuk tour of Porto",d:"Through the old city and over the river, ending at WOW in Gaia.",img:"porto",link:"https://en.wikipedia.org/wiki/Porto",more:"Porto"},
+  {time:"Lunch",t:"A francesinha at Café Santiago",d:"Porto's own sandwich: layered meats, melted cheese and a beer sauce. A must, once.",img:"francesinha",link:MAPS("Café Santiago Porto"),more:"Map"},
+  {time:"Afternoon",t:"WOW, World of Wine",d:"Museums and the story of port wine in the old cellars of Gaia, looking back over Porto.",img:"wow",link:"https://wow.pt/",more:"wow.pt"},
+  {time:"Dinner",t:"Dinner at WOW",d:"At one of the restaurants in the WOW quarter.",img:"gaia",link:"https://wow.pt/",more:"wow.pt"},
+  {time:"Evening",t:"Avenida dos Aliados",d:"Porto's grand avenue, its lights and its Christmas tree.",img:"aliados",link:MAPS("Avenida dos Aliados Porto"),more:"Map",xmas:1},
+  {time:"Evening",t:"Porto Christmas market",d:"In the Palácio de Cristal gardens. Dates confirmed in early December.",img:"cristal",link:MAPS("Jardins do Palácio de Cristal Porto"),more:"Map",xmas:1},
+ ]},
+ {d:"2026-12-19",dow:"Sat",title:"Coimbra, then home to the farm",pt:"A caminho de casa",night:"Home in Avelar",wx:["Coimbra","Avelar"],sunset:"17:10",items:[
+  {time:"Morning",t:"Shelly flies home from Porto",d:"Goodbyes at the airport, about twenty minutes from the hotel.",cls:"travel"},
+  {time:"Midday",t:"The Joanina Library",d:"A gilded baroque library inside one of Europe's oldest universities.",img:"joanina",link:"https://visit.uc.pt/en/",more:"Visit the University"},
+  {time:"Afternoon",t:"Coimbra Christmas market",d:"Stalls in Praça do Comércio in the old town, with lunch nearby.",img:"coimbracity",link:"https://www.coimbra.pt/2026/11/coimbra-celebra-o-natal-com-a-novidade-da-estacao-natal-e-uma-programacao-ate-6-de-janeiro/",more:"Coimbra Natal",xmas:1},
+  {time:"Evening",t:"Fires lit at the farm",d:"Arrive in Avelar to a decorated house and a warm fire.",img:"avelar",xmas:1},
+ ]},
+ {d:"2026-12-20",dow:"Sun",title:"A day at the farm",pt:"Em casa",night:"Home in Avelar",wx:["Avelar"],sunset:"17:11",items:[
+  {time:"Morning",t:"A slow morning",d:"Coffee by the fire.",ph:"Bom dia",xmas:1},
+  {time:"Midday",t:"Fragas de São Simão",d:"A river gorge close to home, with walkways and viewpoints.",img:"fragas",link:MAPS("Fragas de São Simão"),more:"Map"},
+  {time:"Evening",t:"Family dinner at home",d:"The whole family around the table.",ph:"Consoada",xmas:1},
+ ]},
+ {d:"2026-12-21",dow:"Mon",title:"Óbidos at dusk",pt:"Óbidos Vila Natal",night:"Upon Angels, Lisbon",wx:["Óbidos","Lisbon"],sunset:"17:15",items:[
+  {time:"Morning",t:"An easy morning at the farm",d:"We leave Avelar about 14:00, about an hour and a half to Óbidos.",cls:"travel"},
+  {time:"15:30 to 18:00",t:"Óbidos Vila Natal",d:"A walled medieval town turned Christmas village. Ginjinha in a chocolate cup, and the lights coming on at dusk.",img:"obidos",link:"https://www.obidosvilanatal.pt/",more:"Óbidos Vila Natal",xmas:1},
+  {time:"Dinner",t:"Fado at Clube de Fado",d:"Dinner and live fado in Alfama on the last night.",img:"fado",link:"https://www.clube-de-fado.com/",more:"Clube de Fado"},
+ ]},
+ {d:"2026-12-22",dow:"Tue",title:"Boa viagem, Liana",pt:"Até breve",night:"",wx:["Lisbon"],sunset:"",items:[
+  {time:"Breakfast",t:"Pastéis de nata at Manteigaria",d:"Warm custard tarts for one last stop.",img:"nata",link:MAPS("Manteigaria Lisboa"),more:"Map"},
+  {time:"Then",t:"Liana flies home",d:"Até breve!",cls:"travel"},
+ ]},
+];
+
+const $=id=>document.getElementById(id);
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+// string of lights
+(function(){const cols=["#ff4d4d","#ffd24d","#4dd2ff","#7dff7a","#ff8af0"];const b=$("bulbs");const n=window.innerWidth<600?11:22;
+ for(let i=0;i<n;i++){const s=el("span","bulb");s.style.setProperty("--c",cols[i%cols.length]);s.style.setProperty("--y",(8+Math.abs(Math.sin(i*1.3))*16)+"px");s.style.setProperty("--d",(i*0.23%2.4)+"s");s.style.position="relative";b.append(s);}})();
+
+// countdown
+(function(){const arr=new Date("2026-12-15T00:00:00"),end=new Date("2026-12-23T00:00:00"),now=new Date();
+ const days=Math.ceil((arr-now)/864e5);
+ if(days>0){$("days-left").textContent=days;$("days-lbl").textContent=days===1?"day until you land in Lisbon":"days until you land in Lisbon";}
+ else if(now<end){$("days-left").textContent="Day "+(Math.floor((now-arr)/864e5)+1);$("days-lbl").textContent="of the trip. Feliz Natal!";}
+ else{$("days-left").textContent="★";$("days-lbl").textContent="What a Christmas. Até breve!";}})();
+
+const WX={0:["☀️","Clear"],1:["🌤️","Mostly clear"],2:["⛅","Partly cloudy"],3:["☁️","Cloudy"],45:["🌫️","Fog"],48:["🌫️","Fog"],51:["🌦️","Drizzle"],53:["🌦️","Drizzle"],55:["🌦️","Drizzle"],61:["🌧️","Light rain"],63:["🌧️","Rain"],65:["🌧️","Heavy rain"],80:["🌦️","Showers"],81:["🌧️","Showers"],82:["⛈️","Heavy showers"],95:["⛈️","Thunderstorms"]};
+let FC={}; // FC[place][date]={hi,lo,rain,code}
+
+function chips(day){
+ const box=el("div","wx");
+ for(const p of day.wx){
+  const f=FC[p]&&FC[p][day.d]; const v=f||CLIMATE[p];
+  const c=el("span","chip");
+  if(f){const w=WX[f.code]||["🌡️",""];c.append(el("span","ic",w[0]));}
+  else c.append(el("span","ic","🌡️"));
+  const F=x=>Math.round(x*9/5+32);
+  c.append(el("b",null,p),el("span",null,F(v.hi)+"° / "+F(v.lo)+"°F"),el("span",null,Math.round(v.rain)+"% rain"));
+  if(f&&WX[f.code])c.append(el("span",null,WX[f.code][1]));
+  c.append(el("span","k "+(f?"f":"t"),f?"Forecast":"Typical"));
+  box.append(c);
+ }
+ if(day.sunset){const s=el("span","chip sun");s.append(el("span","ic","🌅"),el("span",null,"Sunset "+day.sunset));box.append(s);}
+ return box;
+}
+
+function render(){
+ const nav=$("nav"),root=$("days");nav.replaceChildren();root.replaceChildren();
+ for(const day of DAYS){
+  const id="dec"+day.d.slice(8);
+  const a=el("a",null,day.dow+" "+(+day.d.slice(8)));a.href="#"+id;nav.append(a);
+  const sec=el("section","day");sec.id=id;
+  const dh=el("div","dhead");
+  const dt=el("div","date");dt.append(el("div","m","DEZ"),el("div","d",String(+day.d.slice(8))),el("div","w",day.dow));
+  const tx=el("div");tx.append(el("div","pt",day.pt),el("h2",null,day.title));
+  if(day.night)tx.append(el("div","night","🛏 "+day.night));
+  dh.append(dt,tx);sec.append(dh,chips(day));
+  const cards=el("div","cards");
+  for(const it of day.items){
+   const c=el("article","card"+(it.cls?" "+it.cls:""));
+   if(it.img||it.ph){
+    const f=el("figure");
+    if(it.img){const im=document.createElement("img");im.src="img/"+it.img+".jpg";im.alt=it.t;im.loading="lazy";f.append(im);
+     if(SRC[it.img]){const fc=el("figcaption");const pa=el("a",null,"Photo");pa.href=SRC[it.img];pa.target="_blank";pa.rel="noopener";fc.append(pa);f.append(fc);}}
+    else{const ph=el("div","ph");ph.append(el("span",null,it.ph));f.append(ph);}
+    if(it.xmas)f.append(el("span","xm","Natal"));
+    c.append(f);
+   }
+   const b=el("div","cb");b.append(el("span","time",it.time),el("span","ct",it.t));
+   if(it.d)b.append(el("span","cd",it.d));
+   if(it.link){const m=el("a","more",(it.more||"More")+" ↗");m.href=it.link;m.target="_blank";m.rel="noopener";b.append(m);}
+   c.append(b);cards.append(c);
+  }
+  sec.append(cards);root.append(sec);
+ }
+}
+render();
+
+// live forecast (Open-Meteo gives 16 days ahead); falls back to typical conditions
+(async()=>{
+ try{
+  const names=Object.keys(PLACES);
+  const u="https://api.open-meteo.com/v1/forecast?latitude="+names.map(n=>PLACES[n][0]).join(",")+"&longitude="+names.map(n=>PLACES[n][1]).join(",")+"&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=Europe%2FLisbon&forecast_days=16";
+  const r=await fetch(u);if(!r.ok)return;let data=await r.json();if(!Array.isArray(data))data=[data];
+  let any=false;
+  data.forEach((loc,i)=>{const p=names[i],dl=loc.daily;if(!dl)return;FC[p]={};
+   dl.time.forEach((t,j)=>{if(t>="2026-12-15"&&t<="2026-12-22"&&dl.temperature_2m_max[j]!=null){FC[p][t]={hi:dl.temperature_2m_max[j],lo:dl.temperature_2m_min[j],rain:dl.precipitation_probability_max[j]??0,code:dl.weather_code[j]};any=true;}});});
+  if(any)render();
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
