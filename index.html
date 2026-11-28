@@ -79,6 +79,13 @@ nav.days .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bot
 nav.days a{flex:0 0 auto;text-decoration:none;color:var(--azul);font-weight:600;font-size:14px;padding:7px 13px;border-radius:999px;border:1.5px solid var(--azul);background:#fff}
 nav.days a:hover,nav.days a:focus-visible{background:var(--azul);color:#fff;outline:none}
 
+.flts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.flt{background:#fff;border-radius:16px;padding:20px 22px;box-shadow:0 6px 24px rgba(16,42,94,.08);border-top:4px solid #b3122e}
+.flt h3{font-family:"Playfair Display",serif;margin:0 0 10px;font-size:1.3rem}
+.flt dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0;font-size:.95rem}
+.flt dt{color:#b3122e;font-weight:600;text-transform:uppercase;font-size:.75rem;letter-spacing:.06em;padding-top:3px}
+.flt dd{margin:0;line-height:1.45}
+#flights{margin-bottom:8px}
 /* DAYS */
 section.day{padding:46px 0 6px;scroll-margin-top:64px}
 .dhead{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-bottom:16px}
@@ -154,6 +161,25 @@ footer .big{font-family:var(--display);font-style:italic;font-size:26px;color:va
 <div class="tileband" aria-hidden="true"></div>
 
 <div class="wrap">
+  <section id="flights" class="staysec">
+    <div class="sh"><span class="pt">Os voos</span><h2>Flights</h2></div>
+    <div class="flts">
+      <article class="flt">
+        <h3>Shelly</h3>
+        <dl>
+          <dt>Arrives</dt><dd><b>Mon 14 Dec, 08:00, Lisbon</b><br>Delta 272 from New York JFK (leaves Sun 13 at 20:15, after Delta 2647 from Tampa)</dd>
+          <dt>Leaves</dt><dd><b>Sat 19 Dec, 10:15, Porto</b><br>Delta 139 to New York JFK, then Delta 1636 to Tampa, landing 23:12</dd>
+        </dl>
+      </article>
+      <article class="flt">
+        <h3>Liana</h3>
+        <dl>
+          <dt>Arrives</dt><dd><b>Mon 14 Dec, Lisbon</b><br>Flight details to come</dd>
+          <dt>Leaves</dt><dd><b>Tue 22 Dec, Lisbon</b><br>Flight details to come</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
   <section id="stays" class="staysec">
     <div class="sh"><span class="pt">Onde ficamos</span><h2>Where we're staying</h2></div>
     <div class="stays">
@@ -226,7 +252,14 @@ const DAYS=[
   {time:"After dark",t:"The Christmas lights walk",d:"Chiado, Rua Augusta and its triumphal arch, then the giant tree in Praça do Comércio.",img:"lights",link:"https://en.wikipedia.org/wiki/Rua_Augusta_Arch",more:"Rua Augusta Arch",xmas:1},
   {time:"Dinner",t:"Taberna da Rua das Flores",d:"A tiny Chiado taberna with Portuguese small plates. A gentle first night.",img:"chiado",link:MAPS("Taberna da Rua das Flores Lisboa"),more:"Map"},
  ]},
- {d:"2026-12-15",dow:"Tue",title:"A whole day in Sintra",pt:"Sintra Mágica",night:"Upon Angels, Lisbon",wx:["Sintra"],sunset:"17:13",items:[
+ {d:"2026-12-15",dow:"Tue",title:"A Christmas day in Lisbon",pt:"Natal em Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
+  {time:"10:00",t:"Tuk-tuk tour of Lisbon",d:"About two hours through Alfama, Graça and Mouraria, stopping at the viewpoints. The whole city first, then the Christmas exploring.",img:"alfama",link:"https://en.wikipedia.org/wiki/Alfama",more:"Alfama"},
+  {time:"12:30",t:"Lunch at Café Lisboa",d:"José Avillez's café on Largo de São Carlos, beside the opera house.",img:"saocarlos",link:MAPS("Café Lisboa José Avillez Largo de São Carlos"),more:"Map"},
+  {time:"14:30",t:"Wonderland Lisboa",d:"The Christmas fair in Parque Eduardo VII: a Ferris wheel over the city, an ice rink and stalls. Free entry.",img:"wonder",link:"https://www.wonderlandlisboa.pt/",more:"Wonderland Lisboa",xmas:1},
+  {time:"About 17:00",t:"Sunset at a viewpoint",d:"After a rest at the hotel. Lisbon in the golden hour.",img:"lisbon",link:"https://en.wikipedia.org/wiki/Lisbon",more:"Lisbon"},
+  {time:"20:00",t:"Dinner at Rosamar",d:"Rua da Rosa, at the top of Bairro Alto. A table for four at 20:00.",img:"bairroalto",link:MAPS("Rosamar Rua da Rosa 317 Lisboa"),more:"Map"},
+ ]},
+ {d:"2026-12-16",dow:"Wed",title:"A whole day in Sintra",pt:"Sintra Mágica",night:"Upon Angels, Lisbon",wx:["Sintra"],sunset:"17:13",items:[
   {time:"About 9:30",t:"The train to Sintra",d:"About 40 minutes from Rossio station, ten minutes from the hotel. No car and no parking hunt: Sintra's old town is closed to visitors' cars.",cls:"travel"},
   {time:"Late morning",t:"Quinta da Regaleira",d:"The initiation well, grottoes and gardens of a romantic palace in the hills. A ten-minute walk from the village. About two hours.",img:"regaleira",link:"https://www.regaleira.pt/",more:"regaleira.pt"},
   {time:"Lunch",t:"Tascantiga",d:"Small plates in the old town, near the National Palace.",img:"tasc",link:MAPS("Tascantiga Sintra"),more:"Map"},
@@ -235,13 +268,6 @@ const DAYS=[
   {time:"If there's energy",t:"Monserrate",d:"A short tuk-tuk ride out of town: an exotic palace in lace-like stone, set in gardens of plants from around the world. Quieter than Pena, with gentle paths.",img:"monserrate",link:"https://www.parquesdesintra.pt/en/parks-monuments/park-and-palace-of-monserrate/",more:"Parques de Sintra"},
   {time:"Dusk",t:"Sintra Mágica",d:"Sintra's Christmas: the lit path along Volta do Duche with its Christmas market, and lights and shows in the square in front of the National Palace. Free.",img:"duche",link:"https://insidesintra.com/en/events/sintra-magica-natal-2026/",more:"Sintra Mágica",xmas:1},
   {time:"Evening",t:"Train back to Lisbon",d:"Dinner near the hotel, kept easy.",cls:"travel"},
- ]},
- {d:"2026-12-16",dow:"Wed",title:"A Christmas day in Lisbon",pt:"Natal em Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:15",items:[
-  {time:"10:00",t:"Tuk-tuk tour of Lisbon",d:"About two hours through Alfama, Graça and Mouraria, stopping at the viewpoints. The whole city first, then the Christmas exploring.",img:"alfama",link:"https://en.wikipedia.org/wiki/Alfama",more:"Alfama"},
-  {time:"12:30",t:"Lunch at Café Lisboa",d:"José Avillez's café on Largo de São Carlos, beside the opera house.",img:"saocarlos",link:MAPS("Café Lisboa José Avillez Largo de São Carlos"),more:"Map"},
-  {time:"14:30",t:"Wonderland Lisboa",d:"The Christmas fair in Parque Eduardo VII: a Ferris wheel over the city, an ice rink and stalls. Free entry.",img:"wonder",link:"https://www.wonderlandlisboa.pt/",more:"Wonderland Lisboa",xmas:1},
-  {time:"About 17:00",t:"Sunset at a viewpoint",d:"After a rest at the hotel. Lisbon in the golden hour.",img:"lisbon",link:"https://en.wikipedia.org/wiki/Lisbon",more:"Lisbon"},
-  {time:"20:00",t:"Dinner at Rosamar",d:"Rua da Rosa, at the top of Bairro Alto. Booked: a table for four at 20:00.",img:"bairroalto",link:MAPS("Rosamar Rua da Rosa 317 Lisboa"),more:"Map"},
  ]},
  {d:"2026-12-17",dow:"Thu",title:"Óbidos, then north to Porto",pt:"Rumo ao Porto",night:"Eurostars Porto Douro",wx:["Óbidos","Porto"],sunset:"17:05 in Porto",items:[
   {time:"Morning",t:"Check out and drive to Óbidos",d:"About an hour north of Lisbon.",cls:"travel"},
@@ -316,7 +342,7 @@ function chips(day){
 
 function render(){
  const nav=$("nav"),root=$("days");nav.replaceChildren();root.replaceChildren();
- const sa=el("a",null,"🛏 Where we stay");sa.href="#stays";nav.append(sa);
+ const fa=el("a",null,"✈ Flights");fa.href="#flights";nav.append(fa);const sa=el("a",null,"🛏 Where we stay");sa.href="#stays";nav.append(sa);
  for(const day of DAYS){
   const id="dec"+day.d.slice(8);
   const a=el("a",null,day.dow+" "+(+day.d.slice(8)));a.href="#"+id;nav.append(a);
