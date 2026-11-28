@@ -220,23 +220,21 @@ const PLACES={"Lisbon":[38.72,-9.14],"Sintra":[38.80,-9.38],"Porto":[41.15,-8.61
 const CLIMATE={"Lisbon":{hi:16,lo:10,rain:35},"Sintra":{hi:15,lo:9,rain:42},"Porto":{hi:14,lo:9,rain:49},"Coimbra":{hi:15,lo:7,rain:45},"Avelar":{hi:13,lo:7,rain:48},"Óbidos":{hi:15,lo:9,rain:45}};
 
 const DAYS=[
- {d:"2026-12-14",dow:"Mon",title:"Straight to Sintra",pt:"Sintra Mágica",night:"Upon Angels, Lisbon",wx:["Sintra","Lisbon"],sunset:"17:13",items:[
-  {time:"08:00",t:"Land and into the car",d:"Shelly lands at 08:00 on Delta 272 from New York JFK. Liana's flight to come. We meet you at Lisbon airport and drive straight to Sintra, about 40 minutes. Bags stay in the car; we park at the edge of town, since the old town is closed to visitors' cars.",cls:"travel"},
-  {time:"Late morning",t:"Quinta da Regaleira",d:"The initiation well, grottoes and gardens of a romantic palace in the hills. About two hours, and the best cure for a long flight.",img:"regaleira",link:"https://www.regaleira.pt/",more:"regaleira.pt"},
+ {d:"2026-12-14",dow:"Mon",title:"Welcome to Lisbon",pt:"Bem-vindas a Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
+  {time:"08:00",t:"Land and rest",d:"Shelly lands at 08:00 on Delta 272 from New York JFK. Liana's flight to come. The room is booked from the night before, so you can go straight to bed after the flight.",cls:"travel"},
+  {time:"Afternoon",t:"A slow first day",d:"A late lunch near the hotel and a wander, nothing booked.",cls:"travel"},
+  {time:"After dark",t:"The Christmas lights walk",d:"Chiado, Rua Augusta and its triumphal arch, then the giant tree in Praça do Comércio.",img:"lights",link:"https://en.wikipedia.org/wiki/Rua_Augusta_Arch",more:"Rua Augusta Arch",xmas:1},
+  {time:"Dinner",t:"Taberna da Rua das Flores",d:"A tiny Chiado taberna with Portuguese small plates. A gentle first night.",img:"chiado",link:MAPS("Taberna da Rua das Flores Lisboa"),more:"Map"},
+ ]},
+ {d:"2026-12-15",dow:"Tue",title:"A whole day in Sintra",pt:"Sintra Mágica",night:"Upon Angels, Lisbon",wx:["Sintra"],sunset:"17:13",items:[
+  {time:"About 9:30",t:"The train to Sintra",d:"About 40 minutes from Rossio station, ten minutes from the hotel. No car and no parking hunt: Sintra's old town is closed to visitors' cars.",cls:"travel"},
+  {time:"Late morning",t:"Quinta da Regaleira",d:"The initiation well, grottoes and gardens of a romantic palace in the hills. A ten-minute walk from the village. About two hours.",img:"regaleira",link:"https://www.regaleira.pt/",more:"regaleira.pt"},
   {time:"Lunch",t:"Tascantiga",d:"Small plates in the old town, near the National Palace.",img:"tasc",link:MAPS("Tascantiga Sintra"),more:"Map"},
   {time:"Then",t:"Travesseiros at Piriquita",d:"Sintra's famous pastries: puff pastry pillows filled with almond cream, and little cheese tarts called queijadas. Baking since 1862.",img:"travesseiro",link:MAPS("Piriquita Sintra"),more:"Map"},
-  {time:"Afternoon",t:"Sintra National Palace",d:"The palace with the two giant white chimneys, right in the village. Painted ceilings of swans and magpies, and some of the oldest tiles in Portugal. Flat and easy, about an hour.",img:"sintrapalace",link:"https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/",more:"Parques de Sintra"},
-  {time:"If there's energy",t:"Monserrate",d:"Five minutes' drive out of town: an exotic palace in lace-like stone, set in gardens of plants from around the world. Quieter than Pena, with gentle paths.",img:"monserrate",link:"https://www.parquesdesintra.pt/en/parks-monuments/park-and-palace-of-monserrate/",more:"Parques de Sintra"},
+  {time:"Early afternoon",t:"Sintra National Palace",d:"The palace with the two giant white chimneys, right in the village. Painted ceilings of swans and magpies, and some of the oldest tiles in Portugal. Flat and easy, about an hour.",img:"sintrapalace",link:"https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/",more:"Parques de Sintra"},
+  {time:"If there's energy",t:"Monserrate",d:"A short tuk-tuk ride out of town: an exotic palace in lace-like stone, set in gardens of plants from around the world. Quieter than Pena, with gentle paths.",img:"monserrate",link:"https://www.parquesdesintra.pt/en/parks-monuments/park-and-palace-of-monserrate/",more:"Parques de Sintra"},
   {time:"Dusk",t:"Sintra Mágica",d:"Sintra's Christmas: the lit path along Volta do Duche with its Christmas market, and lights and shows in the square in front of the National Palace. Free.",img:"duche",link:"https://insidesintra.com/en/events/sintra-magica-natal-2026/",more:"Sintra Mágica",xmas:1},
-  {time:"Evening",t:"Drive to Lisbon and check in",d:"About 40 minutes. An easy dinner near the hotel, and an early night.",cls:"travel"},
- ]},
- {d:"2026-12-15",dow:"Tue",title:"Belém and the Lisbon lights",pt:"Bem-vindas a Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
-  {time:"Morning",t:"Sleep in",d:"Breakfast whenever you wake up.",cls:"travel"},
-  {time:"Late morning",t:"Jerónimos Monastery",d:"Lisbon's great monastery in Belém, built with spice-trade money. The two-story stone cloister is the thing to see.",img:"jeronimos",link:"https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",more:"Jerónimos"},
-  {time:"Then",t:"Pastéis de Belém",d:"Next door, the bakery that has made the original custard tart since 1837. Eat them warm with cinnamon.",img:"belem",link:"https://pasteisdebelem.pt/en/",more:"pasteisdebelem.pt"},
-  {time:"Afternoon",t:"Rest at the hotel",d:"Feet up before the evening.",cls:"travel"},
-  {time:"After dark",t:"The Christmas lights walk",d:"Chiado, Rua Augusta and its triumphal arch, then the giant tree in Praça do Comércio.",img:"lights",link:"https://en.wikipedia.org/wiki/Rua_Augusta_Arch",more:"Rua Augusta Arch",xmas:1},
-  {time:"Dinner",t:"Taberna da Rua das Flores",d:"A tiny Chiado taberna with Portuguese small plates.",img:"chiado",link:MAPS("Taberna da Rua das Flores Lisboa"),more:"Map"},
+  {time:"Evening",t:"Train back to Lisbon",d:"Dinner near the hotel, kept easy.",cls:"travel"},
  ]},
  {d:"2026-12-16",dow:"Wed",title:"A Christmas day in Lisbon",pt:"Natal em Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:15",items:[
   {time:"10:00",t:"Tuk-tuk tour of Lisbon",d:"About two hours through Alfama, Graça and Mouraria, stopping at the viewpoints. The whole city first, then the Christmas exploring.",img:"alfama",link:"https://en.wikipedia.org/wiki/Alfama",more:"Alfama"},
