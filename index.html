@@ -174,8 +174,8 @@ footer .big{font-family:var(--display);font-style:italic;font-size:26px;color:va
       <article class="flt">
         <h3>Liana</h3>
         <dl>
-          <dt>Arrives</dt><dd><b>Mon 14 Dec, Lisbon</b><br>Flight details to come</dd>
-          <dt>Leaves</dt><dd><b>Tue 22 Dec, Lisbon</b><br>Flight details to come</dd>
+          <dt>Arrives</dt><dd><b>Mon 14 Dec, 08:00, Lisbon</b><br>Delta 272 from New York JFK, the same flight as Shelly (leaves Sun 13 at 20:15, after Delta 2398 from Atlanta)</dd>
+          <dt>Leaves</dt><dd><b>Tue 22 Dec, 11:15, Lisbon</b><br>Delta 125 to Boston, then Delta 2330 to Atlanta, landing 20:35</dd>
         </dl>
       </article>
     </div>
@@ -247,7 +247,7 @@ const CLIMATE={"Lisbon":{hi:16,lo:10,rain:35},"Sintra":{hi:15,lo:9,rain:42},"Por
 
 const DAYS=[
  {d:"2026-12-14",dow:"Mon",title:"Welcome to Lisbon",pt:"Bem-vindas a Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
-  {time:"08:00",t:"Land and rest",d:"Shelly lands at 08:00 on Delta 272 from New York JFK. Liana's flight to come. The room is booked from the night before, so you can go straight to bed after the flight.",cls:"travel"},
+  {time:"08:00",t:"Land and rest",d:"Liana and Shelly land together at 08:00 on Delta 272 from New York JFK. The room is booked from the night before, so you can go straight to bed after the flight.",cls:"travel"},
   {time:"Afternoon",t:"A slow first day",d:"A late lunch near the hotel and a wander, nothing booked.",cls:"travel"},
   {time:"After dark",t:"The Christmas lights walk",d:"Chiado, Rua Augusta and its triumphal arch, then the giant tree in Praça do Comércio.",img:"lights",link:"https://en.wikipedia.org/wiki/Rua_Augusta_Arch",more:"Rua Augusta Arch",xmas:1},
   {time:"Dinner",t:"Taberna da Rua das Flores",d:"A tiny Chiado taberna with Portuguese small plates. A gentle first night.",img:"chiado",link:MAPS("Taberna da Rua das Flores Lisboa"),more:"Map"},
@@ -301,8 +301,8 @@ const DAYS=[
   {time:"Dinner",t:"Fado at Clube de Fado",d:"Dinner and live fado in Alfama on the last night.",img:"fado",link:"https://www.clube-de-fado.com/",more:"Clube de Fado"},
  ]},
  {d:"2026-12-22",dow:"Tue",title:"Boa viagem, Liana",pt:"Até breve",night:"",wx:["Lisbon"],sunset:"",items:[
-  {time:"Breakfast",t:"Pastéis de nata at Manteigaria",d:"Warm custard tarts for one last stop.",img:"nata",link:MAPS("Manteigaria Lisboa"),more:"Map"},
-  {time:"Then",t:"Liana flies home",d:"Até breve!",cls:"travel"},
+  {time:"8:00",t:"Pastéis de nata at Manteigaria",d:"Warm custard tarts for one last stop, then off to the airport by about 9:00.",img:"nata",link:MAPS("Manteigaria Lisboa"),more:"Map"},
+  {time:"11:15",t:"Liana flies home",d:"Delta 125 to Boston, then on to Atlanta. Até breve!",cls:"travel"},
  ]},
 ];
 
