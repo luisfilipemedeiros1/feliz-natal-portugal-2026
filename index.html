@@ -260,10 +260,12 @@ const DAYS=[
   {time:"20:30",t:"Dinner at Taberna Meia Porta",d:"A small Lisbon taberna on Travessa do Alcaide, just below Bairro Alto. A table for four, booked.",img:"chiado",link:MAPS("Taberna Meia Porta Travessa do Alcaide 22A Lisboa"),more:"Map"},
  ]},
  {d:"2026-12-15",dow:"Tue",title:"A Christmas day in Lisbon",pt:"Natal em Lisboa",night:"Upon Angels, Lisbon",wx:["Lisbon"],sunset:"17:14",items:[
-  {time:"10:00",t:"Tuk-tuk tour of Lisbon",d:"About two hours through Alfama, Graça and Mouraria, stopping at the viewpoints. We'll pick one up on the day. The whole city first, then the Christmas exploring.",img:"alfama",link:"https://en.wikipedia.org/wiki/Alfama",more:"Alfama"},
-  {time:"12:30",t:"Lunch at Cantinho do Avillez",d:"José Avillez's relaxed Chiado restaurant on Rua dos Duques de Bragança, a few steps from the opera house. A table for four at 12:30.",img:"saocarlos",link:MAPS("Cantinho do Avillez Chiado Lisboa"),more:"Map"},
-  {time:"14:00",t:"The Carmo Convent and A Vida Portuguesa",d:"A five-minute walk from lunch to Largo do Carmo, where the church has stood open to the sky since the 1755 earthquake, its roofless Gothic arches one of Lisbon's most striking sights. Then a few steps down to A Vida Portuguesa, a shop of classic Portuguese brands: soaps, tins of sardines, ceramics and notebooks in their old wrapping. Easy Christmas presents to carry home.",img:"chiado",link:"https://en.wikipedia.org/wiki/Carmo_Convent_(Lisbon)",more:"Carmo Convent"},
-  {time:"About 16:45",t:"Sunset at Senhora do Monte",d:"After a rest at the hotel. Miradouro da Senhora do Monte is the highest viewpoint in the city, a short taxi or a 20-minute uphill walk from the hotel. Lisbon in the golden hour.",img:"lisbon",link:"https://en.wikipedia.org/wiki/Lisbon",more:"Lisbon"},
+  {time:"11:00 to 13:00",t:"Tuk-tuk tour of Lisbon",d:"The Welcome Tour with Eco Tuk Tuk, two hours through Alfama, Graça and Mouraria with stops at the viewpoints. Booked: one tuk-tuk, booking 396576748. Check the confirmation email for the meeting point.",img:"alfama",link:"https://www.ecotuktuk.com/",more:"Eco Tuk Tuk"},
+  {time:"13:15",t:"Lunch at Cantinho do Avillez",d:"José Avillez's relaxed Chiado restaurant on Rua dos Duques de Bragança, a few steps from the opera house. A table for four at 13:15.",img:"saocarlos",link:MAPS("Cantinho do Avillez Chiado Lisboa"),more:"Map"},
+  {time:"14:30",t:"The Carmo Convent and A Vida Portuguesa",d:"A five-minute walk from lunch to Largo do Carmo, where the church has stood open to the sky since the 1755 earthquake, its roofless Gothic arches one of Lisbon's most striking sights. Then a few steps down to A Vida Portuguesa, a shop of classic Portuguese brands: soaps, tins of sardines, ceramics and notebooks in their old wrapping. Easy Christmas presents to carry home.",img:"chiado",link:"https://en.wikipedia.org/wiki/Carmo_Convent_(Lisbon)",more:"Carmo Convent"},
+  {time:"15:15",t:"Up to Príncipe Real",d:"Uphill along Rua da Misericórdia to the São Pedro de Alcântara viewpoint, with the castle and Graça across the valley. Then on to Príncipe Real: the garden with its giant cedar spreading over a frame like an umbrella, and the shops in the old palace of Embaixada. About 20 minutes of walking in all.",img:"bairroalto",link:"https://en.wikipedia.org/wiki/Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara",more:"São Pedro de Alcântara"},
+  {time:"15:45",t:"Back to the hotel by 16:00",d:"An Uber or taxi from Praça do Príncipe Real, about 15 minutes. Or on foot, about 35 minutes and mostly downhill, but the last part climbs to Anjos.",cls:"travel"},
+  {time:"About 16:45",t:"Sunset at a viewpoint",d:"After a rest at the hotel. Lisbon in the golden hour.",img:"lisbon",link:"https://en.wikipedia.org/wiki/Lisbon",more:"Lisbon"},
   {time:"20:00",t:"Dinner at Rosamar",d:"Rua da Rosa, at the top of Bairro Alto. A table for four at 20:00.",img:"bairroalto",link:MAPS("Rosamar Rua da Rosa 317 Lisboa"),more:"Map"},
  ]},
  {d:"2026-12-16",dow:"Wed",title:"A whole day in Sintra",pt:"Sintra Mágica",night:"Upon Angels, Lisbon",wx:["Sintra"],sunset:"17:13",items:[
@@ -356,10 +358,10 @@ const ROUTES={
   ["w","Walk: Gulbenkian, the park, the Avenida, the Baixa, then dinner",["Museu Calouste Gulbenkian, Lisboa","Jardim Amália Rodrigues, Lisboa","Marquês de Pombal, Lisboa","Cinema São Jorge, Avenida da Liberdade, Lisboa","Praça dos Restauradores, Lisboa","Rossio, Lisboa","Arco da Rua Augusta, Lisboa","Praça do Comércio, Lisboa","Taberna Meia Porta, Travessa do Alcaide 22A, Lisboa"]],
   ["d","Taxi: dinner back to the hotel",["Taberna Meia Porta, Travessa do Alcaide 22A, Lisboa",HOTEL_L]]],
  "2026-12-15":[
-  ["w","Walk: lunch, the Carmo Convent, A Vida Portuguesa",["Cantinho do Avillez, Rua dos Duques de Bragança 7, Lisboa","Convento do Carmo, Lisboa","A Vida Portuguesa, Rua Anchieta 11, Lisboa"]],
-  ["d","Taxi: Chiado back to the hotel",["A Vida Portuguesa, Rua Anchieta 11, Lisboa",HOTEL_L]],
-  ["w","Walk: hotel to Senhora do Monte for sunset",[HOTEL_L,"Miradouro da Senhora do Monte, Lisboa"]],
-  ["d","Taxi: Senhora do Monte to Rosamar",["Miradouro da Senhora do Monte, Lisboa","Rosamar, Rua da Rosa 317, Lisboa"]],
+  ["w","Walk: lunch, Carmo, A Vida Portuguesa, São Pedro de Alcântara, Príncipe Real",["Cantinho do Avillez, Rua dos Duques de Bragança 7, Lisboa","Convento do Carmo, Lisboa","A Vida Portuguesa, Rua Anchieta 11, Lisboa","Miradouro de São Pedro de Alcântara, Lisboa","Jardim do Príncipe Real, Lisboa"]],
+  ["d","Uber or taxi: Príncipe Real back to the hotel",["Jardim do Príncipe Real, Lisboa",HOTEL_L]],
+  ["w","Or walk: Príncipe Real back to the hotel",["Jardim do Príncipe Real, Lisboa",HOTEL_L]],
+  ["d","Taxi: hotel to Rosamar",[HOTEL_L,"Rosamar, Rua da Rosa 317, Lisboa"]],
   ["d","Taxi: Rosamar back to the hotel",["Rosamar, Rua da Rosa 317, Lisboa",HOTEL_L]]],
  "2026-12-16":[
   ["d","Taxi: hotel to Quinta da Regaleira",[HOTEL_L,"Quinta da Regaleira, Sintra"]],
